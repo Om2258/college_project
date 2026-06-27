@@ -1,0 +1,79 @@
+[
+  {
+    "id": "grounding-5-4-3-2-1",
+    "title": "5-4-3-2-1 Grounding",
+    "emotions": ["anxiety", "stress", "panic"],
+    "keywords": ["panic", "anxiety", "overthinking", "scared", "nervous", "grounding"],
+    "content": "When anxiety feels intense, use the 5-4-3-2-1 grounding method. Name 5 things you can see, 4 things you can feel, 3 things you can hear, 2 things you can smell, and 1 thing you can taste. This helps bring attention back to the present moment."
+  },
+  {
+    "id": "breathing-long-exhale",
+    "title": "Long Exhale Breathing",
+    "emotions": ["anxiety", "stress", "anger"],
+    "keywords": ["breathing", "panic", "stress", "angry", "calm", "tense"],
+    "content": "A longer exhale can calm the nervous system. Breathe in for 4 counts, hold for 2 counts, and breathe out for 6 counts. Repeat for 3 to 5 rounds. Keep the shoulders relaxed and make the exhale slow rather than forceful."
+  },
+  {
+    "id": "exam-anxiety-plan",
+    "title": "Exam Anxiety Plan",
+    "emotions": ["anxiety", "stress"],
+    "keywords": ["exam", "study", "test", "marks", "failure", "presentation", "college"],
+    "content": "For exam anxiety, separate preparation from worry. Write the topics, choose the top 2 that matter most, study in 25-minute blocks, and take 5-minute breaks. Before the exam, review only key points instead of trying to relearn everything."
+  },
+  {
+    "id": "stress-prioritization",
+    "title": "Stress Prioritization",
+    "emotions": ["stress", "burnout"],
+    "keywords": ["overwhelmed", "deadline", "tasks", "workload", "busy", "pressure", "burnout"],
+    "content": "When there are too many tasks, do a quick brain dump. Put every task on paper, then mark each as urgent, important, or later. Pick one small next action that can be completed in 20 minutes. This reduces mental load and creates movement."
+  },
+  {
+    "id": "sleep-wind-down",
+    "title": "Sleep Wind-Down",
+    "emotions": ["sleep", "anxiety", "stress"],
+    "keywords": ["sleep", "insomnia", "awake", "night", "bed", "tired", "rest"],
+    "content": "For sleep difficulty, build a short wind-down routine. Dim lights, stop scrolling for 20 minutes, write tomorrow's worries on paper, and do a body scan from forehead to feet. If sleep does not come, rest quietly instead of fighting the clock."
+  },
+  {
+    "id": "low-mood-small-steps",
+    "title": "Low Mood Small Steps",
+    "emotions": ["sadness", "depression", "neutral"],
+    "keywords": ["sad", "depressed", "low", "hopeless", "unmotivated", "empty", "numb"],
+    "content": "When mood is low, tiny actions matter. Try one caring action: drink water, sit near natural light, wash your face, send one message to a trusted person, or write three honest lines in a journal. Small steps count because they reduce isolation and restart momentum."
+  },
+  {
+    "id": "loneliness-connection",
+    "title": "Loneliness and Connection",
+    "emotions": ["sadness", "loneliness"],
+    "keywords": ["lonely", "alone", "ignored", "friend", "relationship", "isolated"],
+    "content": "Loneliness often asks for gentle connection, not perfect conversation. Send a simple message such as 'Can we talk for a few minutes?' or spend time in a shared space like a library, class, or common room. Connection can start small."
+  },
+  {
+    "id": "anger-pause",
+    "title": "Anger Pause",
+    "emotions": ["anger", "stress"],
+    "keywords": ["angry", "furious", "argument", "fight", "annoyed", "frustrated", "hate"],
+    "content": "Anger often points to a boundary, hurt, or unmet need. Before replying, pause for 90 seconds, unclench the jaw and hands, and write: 'What I actually need is...'. Respond after the body has cooled a little."
+  },
+  {
+    "id": "journaling-emotion-name",
+    "title": "Emotion Naming Journal",
+    "emotions": ["anxiety", "sadness", "anger", "stress", "neutral"],
+    "keywords": ["journal", "confused", "feelings", "emotion", "thoughts", "overthinking"],
+    "content": "A useful journal prompt is: 'I feel ___ because ___. What I need right now is ___. One small next step is ___.' Naming the feeling can make it less overwhelming and easier to respond to."
+  },
+  {
+    "id": "self-compassion",
+    "title": "Self-Compassion Reset",
+    "emotions": ["sadness", "stress", "anxiety"],
+    "keywords": ["guilt", "failure", "worthless", "mistake", "bad", "ashamed"],
+    "content": "Self-compassion means speaking to yourself the way you would speak to a friend. Try: 'This is hard, and I am allowed to struggle. I can take one step without judging my whole self.' This can reduce shame and make action easier."
+  },
+  {
+    "id": "crisis-support",
+    "title": "Crisis Support",
+    "emotions": ["crisis"],
+    "keywords": ["suicide", "self harm", "hurt myself", "want to die", "kill myself", "end my life"],
+    "content": "If someone may harm themselves, normal coping advice is not enough. Encourage immediate safety: contact emergency services, reach a trusted person nearby, move away from means of harm, and stay with another person while getting help."
+  }
+]
